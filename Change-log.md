@@ -2,22 +2,23 @@
 # Changelog
 Todas as principais mudanças serão atualizadas neste arquivo.
 
-## [Não lançado / Unreleased]
+## [Não lançado]
 
-## [1.0.1] - sem data
-### Adicionado / Added
+### [1.0.1] - sem data prevista (Work in Progress)
+
+#### Adicionado
 - Adicionado a versão em inglês (en)
 
-### Modificado / Changed
+#### Modificado
 - Substituição de cores utilizadas nas lâminas explicativas
 - Aplicação de cores nos níveis de conformidade para melhor agrupamento e distinção entre os níveis (A, AA, AAA)
 
-## [Lançado / Released]
+## [Lançado]
 
 
-## 1.0.0 - 2018-02-25
-### Adicionado / Added
+### 1.0.0 - 2018-02-25
 
+#### Adicionado
 - Organização do repositório no GitHub
 - Publicação da versão 1.0.0 em português brasileiro (pt-br), contendo
 	- 5 Lâminas individuais com instruções e descrições:
