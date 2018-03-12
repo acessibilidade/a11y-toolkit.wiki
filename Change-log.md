@@ -4,7 +4,7 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Não lançado]
 
-### [1.0.1] - sem data prevista (Work in Progress)
+### [1.1.0] - sem data prevista (Work in Progress)
 
 #### Adicionado
 - Adicionado a versão em inglês (en)
