@@ -2,17 +2,6 @@
 # Changelog
 Todas as principais mudanças serão atualizadas neste arquivo.
 
-## [Não lançado]
-
-### [1.2.1] - sem data prevista (Work in Progress)
-
-#### (a ser) Adicionado
-- Adicionado a versão em inglês (en)
-
-#### (a ser) Modificado
-- Substituição de cores utilizadas nas lâminas explicativas
-- Aplicação de cores nos níveis de conformidade para melhor agrupamento e distinção entre os níveis (A, AA, AAA)
-
 ## [Lançado]
 
 ### 1.2.0 - 2018-07-07
@@ -45,6 +34,18 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 		- Link para diretriz completa
 		- QRCode 
 	- 1 caixa para armazenar (arquivo separado)
+
+## [Não lançado]
+
+### [1.2.1] - sem data prevista (Work in Progress)
+
+#### (a ser) Adicionado
+- Adicionado a versão em inglês (en)
+
+#### (a ser) Modificado
+- Substituição de cores utilizadas nas lâminas explicativas
+- Aplicação de cores nos níveis de conformidade para melhor agrupamento e distinção entre os níveis (A, AA, AAA)
+
 
 ---
 Boas práticas baseadas nos documentos [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) e [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
