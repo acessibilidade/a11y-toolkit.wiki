@@ -4,17 +4,24 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Não lançado]
 
-### [1.1.0] - sem data prevista (Work in Progress)
+### [1.2.1] - sem data prevista (Work in Progress)
 
-#### Adicionado
+#### (a ser) Adicionado
 - Adicionado a versão em inglês (en)
 
-#### Modificado
+#### (a ser) Modificado
 - Substituição de cores utilizadas nas lâminas explicativas
 - Aplicação de cores nos níveis de conformidade para melhor agrupamento e distinção entre os níveis (A, AA, AAA)
 
 ## [Lançado]
 
+### 1.2.0 - 2018-07-07
+
+#### Adicionado
+- 17 cards contendo os novos critérios de sucesso WCAG - versão 2.1
+
+#### Modificado
+- sem modificações
 
 ### 1.0.0 - 2018-02-25
 
