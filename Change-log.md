@@ -11,7 +11,7 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 #### Modificado
 - Atualizado lâmina "O que é WCAG?"
-	- WCAg 2.0 para WCAG 2.1
+	- WCAG 2.0 para WCAG 2.1
 	- 61 critérios para 78 critérios
 
 ### 1.0.0 - 2018-02-25
