@@ -4,7 +4,7 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Lançado]
 
-### 1.2.0 - 2018-07-07
+### 1.1.0 - 2018-07-07
 
 #### Adicionado
 - 17 cards contendo os novos critérios de sucesso WCAG - versão 2.1
@@ -37,7 +37,7 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Não lançado]
 
-### [1.2.1] - sem data prevista (Work in Progress)
+### [1.2.0] - sem data prevista (Work in Progress)
 
 #### (a ser) Adicionado
 - Adicionado a versão em inglês (en)
