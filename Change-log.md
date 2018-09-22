@@ -4,6 +4,11 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Lançado]
 
+### 1.1.1 - 2018-09-22
+#### Modificado
+- Atualizado lâmina "O que é WCAG?"
+	- 12 recomendações para 13 recomendações ("Modalidade de Entrada" adicionada)
+
 ### 1.1.0 - 2018-07-07
 
 #### Adicionado
