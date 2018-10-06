@@ -4,6 +4,14 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Lançado]
 
+### 1.1.2 - 2018-10-06
+#### Modificado
+- Ajustes efetuados em alguns cards, para adaptar conteúdo ao português brasileiro:
+	- Critério 1.2.7: Correção de português de "extendida" para "estendida";
+	- Critério 1.2.6: Ajuste de "Língua gestual" para "Língua de sinais";
+	- Critério 2.1.4: Ajuste de "caracter" para "caractere";
+	- Critério 3.1.3: Ajuste de "Palavras invulgares" para "Palavras incomuns".
+
 ### 1.1.1 - 2018-09-22
 #### Modificado
 - Atualizado lâmina "O que é WCAG?"
