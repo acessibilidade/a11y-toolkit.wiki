@@ -7,8 +7,8 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 ### 1.1.2 - 2018-10-06
 #### Modificado
 - Ajustes efetuados em alguns cards, para adaptar conteúdo ao português brasileiro:
-	- Critério 1.2.7: Correção de português de "extendida" para "estendida";
 	- Critério 1.2.6: Ajuste de "Língua gestual" para "Língua de sinais";
+	- Critério 1.2.7: Correção de português de "extendida" para "estendida";
 	- Critério 2.1.4: Ajuste de "caracter" para "caractere";
 	- Critério 3.1.3: Ajuste de "Palavras invulgares" para "Palavras incomuns".
 
