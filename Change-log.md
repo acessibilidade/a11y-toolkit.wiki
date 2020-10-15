@@ -4,6 +4,10 @@ Todas as principais mudanças serão atualizadas neste arquivo.
 
 ## [Lançado]
 
+### 1.1.3 - 2020-10-14
+#### Adicionado
+- Disponibilizado versão em espanhol (por Eduardo Pereyra)
+
 ### 1.1.2 - 2018-10-06
 #### Modificado
 - Ajustes efetuados em alguns cards, para adaptar conteúdo ao português brasileiro:
